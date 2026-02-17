@@ -1,0 +1,9 @@
+nltk
+numpy
+matplotlib.pyplot
+Counter
+brown
+defaultdict
+Counter
+re
+random
